@@ -1,0 +1,16 @@
+{
+  "primary": "#183D35",
+  "primaryDark": "#0F2A24",
+  "ink": "#292B27",
+  "muted": "#5F6158",
+  "line": "#DDD6C6",
+  "surface": "#FBF9F4",
+  "canvas": "#F3EFE5",
+  "footer": "#183D35",
+  "success": "#2E6B4A",
+  "warning": "#875312",
+  "danger": "#A3412A",
+  "accent": "#C66B45",
+  "accentDark": "#A65230",
+  "sage": "#D3D8C7"
+}

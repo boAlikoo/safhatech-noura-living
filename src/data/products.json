@@ -1,0 +1,1417 @@
+[
+  {
+    "slug": "forest-velvet-armchair",
+    "id": "forest-velvet-armchair",
+    "categoryId": "living-room",
+    "brandId": "noura-atelier",
+    "name": {
+      "en": "Forest Velvet Armchair",
+      "ar": "كرسي مخملي بلون الغابة"
+    },
+    "summary": {
+      "en": "Channel-tufted velvet · Oak legs",
+      "ar": "مخمل مضلّع · أرجل من خشب البلوط"
+    },
+    "description": {
+      "en": "A deep armchair with channel-tufted velvet, a softly curved back and solid oak legs.",
+      "ar": "كرسي عميق من المخمل المضلّع بظهر منحنٍ بنعومة وأرجل من خشب البلوط الصلب."
+    },
+    "price": 299,
+    "originalPrice": 399,
+    "availability": "in-stock",
+    "featured": true,
+    "arrivalDate": "2026-12-02",
+    "images": [
+      "/images/products/velvet-armchair.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Dimensions",
+          "ar": "الأبعاد"
+        },
+        "value": {
+          "en": "W 78 × D 82 × H 84 cm",
+          "ar": "العرض ٧٨ × العمق ٨٢ × الارتفاع ٨٤ سم"
+        }
+      },
+      {
+        "label": {
+          "en": "Materials",
+          "ar": "الخامات"
+        },
+        "value": {
+          "en": "Cotton velvet, solid oak legs",
+          "ar": "مخمل قطني وأرجل من البلوط الصلب"
+        }
+      },
+      {
+        "label": {
+          "en": "Care",
+          "ar": "العناية"
+        },
+        "value": {
+          "en": "Vacuum gently; spot clean only",
+          "ar": "تنظيف خفيف بالمكنسة وتنظيف موضعي فقط"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "en": "Channel-tufted velvet",
+        "ar": "مخمل مضلّع"
+      },
+      {
+        "en": "Solid oak legs",
+        "ar": "أرجل من البلوط الصلب"
+      },
+      {
+        "en": "High-resilience foam seat",
+        "ar": "مقعد من إسفنج عالي المرونة"
+      }
+    ],
+    "options": [
+      {
+        "id": "color",
+        "label": {
+          "en": "Upholstery",
+          "ar": "لون التنجيد"
+        },
+        "values": [
+          {
+            "id": "forest",
+            "label": {
+              "en": "Forest Green",
+              "ar": "أخضر الغابة"
+            },
+            "swatch": "#2F4A3A"
+          },
+          {
+            "id": "terracotta",
+            "label": {
+              "en": "Terracotta",
+              "ar": "تيراكوتا"
+            },
+            "swatch": "#B8643F"
+          },
+          {
+            "id": "sage",
+            "label": {
+              "en": "Sage",
+              "ar": "أخضر مريمية"
+            },
+            "swatch": "#A7B29A"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "id": "forest",
+        "options": {
+          "color": "forest"
+        },
+        "price": 299,
+        "availability": "in-stock",
+        "image": "/images/products/velvet-armchair.webp"
+      },
+      {
+        "id": "terracotta",
+        "options": {
+          "color": "terracotta"
+        },
+        "price": 299,
+        "availability": "limited"
+      },
+      {
+        "id": "sage",
+        "options": {
+          "color": "sage"
+        },
+        "price": 319,
+        "availability": "pre-order"
+      }
+    ],
+    "relatedIds": [
+      "round-walnut-coffee-table",
+      "tripod-floor-lamp",
+      "washed-linen-throw",
+      "hand-woven-wool-rug"
+    ]
+  },
+  {
+    "slug": "ivory-linen-sofa",
+    "id": "ivory-linen-sofa",
+    "categoryId": "living-room",
+    "brandId": "noura-atelier",
+    "name": {
+      "en": "Ivory Linen Sofa",
+      "ar": "كنبة كتان عاجية"
+    },
+    "summary": {
+      "en": "Linen blend · Feather-wrapped cushions",
+      "ar": "مزيج كتان · وسائد مغلّفة بالريش"
+    },
+    "description": {
+      "en": "A relaxed sofa in washed linen blend with deep seats and removable cushion covers.",
+      "ar": "كنبة مريحة من مزيج الكتان المغسول بمقاعد عميقة وأغطية وسائد قابلة للنزع."
+    },
+    "price": 899,
+    "availability": "in-stock",
+    "featured": true,
+    "arrivalDate": "2026-11-28",
+    "images": [
+      "/images/products/linen-sofa.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Dimensions",
+          "ar": "الأبعاد"
+        },
+        "value": {
+          "en": "Depth 92 cm · Height 82 cm",
+          "ar": "العمق ٩٢ سم · الارتفاع ٨٢ سم"
+        }
+      },
+      {
+        "label": {
+          "en": "Materials",
+          "ar": "الخامات"
+        },
+        "value": {
+          "en": "Linen-cotton blend, kiln-dried hardwood frame",
+          "ar": "مزيج كتان وقطن وهيكل من خشب صلب مجفّف"
+        }
+      },
+      {
+        "label": {
+          "en": "Care",
+          "ar": "العناية"
+        },
+        "value": {
+          "en": "Removable covers, dry clean",
+          "ar": "أغطية قابلة للنزع وتنظيف جاف"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "en": "Removable covers",
+        "ar": "أغطية قابلة للنزع"
+      },
+      {
+        "en": "Deep 62 cm seats",
+        "ar": "مقاعد بعمق ٦٢ سم"
+      }
+    ],
+    "options": [
+      {
+        "id": "size",
+        "label": {
+          "en": "Size",
+          "ar": "المقاس"
+        },
+        "values": [
+          {
+            "id": "two-seat",
+            "label": {
+              "en": "2-seater · 186 cm",
+              "ar": "مقعدان · ١٨٦ سم"
+            }
+          },
+          {
+            "id": "three-seat",
+            "label": {
+              "en": "3-seater · 226 cm",
+              "ar": "ثلاثة مقاعد · ٢٢٦ سم"
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "id": "two-seat",
+        "options": {
+          "size": "two-seat"
+        },
+        "price": 899,
+        "availability": "in-stock",
+        "image": "/images/products/linen-sofa.webp"
+      },
+      {
+        "id": "three-seat",
+        "options": {
+          "size": "three-seat"
+        },
+        "price": 1149,
+        "availability": "limited"
+      }
+    ],
+    "relatedIds": [
+      "round-walnut-coffee-table",
+      "hand-woven-wool-rug",
+      "washed-linen-throw",
+      "tripod-floor-lamp"
+    ]
+  },
+  {
+    "slug": "cloud-boucle-lounge-chair",
+    "id": "cloud-boucle-lounge-chair",
+    "categoryId": "living-room",
+    "brandId": "noura-atelier",
+    "name": {
+      "en": "Cloud Bouclé Lounge Chair",
+      "ar": "كرسي استرخاء بوكليه"
+    },
+    "summary": {
+      "en": "Ivory bouclé · Swivel base",
+      "ar": "بوكليه عاجي · قاعدة دوّارة"
+    },
+    "description": {
+      "en": "A rounded lounge chair wrapped in soft ivory bouclé on a low swivel base.",
+      "ar": "كرسي استرخاء دائري مكسو بقماش بوكليه عاجي ناعم على قاعدة دوّارة منخفضة."
+    },
+    "price": 449,
+    "availability": "limited",
+    "featured": false,
+    "arrivalDate": "2026-12-10",
+    "images": [
+      "/images/products/boucle-chair.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Dimensions",
+          "ar": "الأبعاد"
+        },
+        "value": {
+          "en": "W 86 × D 80 × H 70 cm",
+          "ar": "العرض ٨٦ × العمق ٨٠ × الارتفاع ٧٠ سم"
+        }
+      },
+      {
+        "label": {
+          "en": "Materials",
+          "ar": "الخامات"
+        },
+        "value": {
+          "en": "Polyester-wool bouclé, steel swivel",
+          "ar": "بوكليه من البوليستر والصوف وقاعدة دوّارة فولاذية"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "en": "360° swivel",
+        "ar": "دوران ٣٦٠ درجة"
+      },
+      {
+        "en": "Textured bouclé",
+        "ar": "قماش بوكليه محبّب"
+      }
+    ],
+    "relatedIds": [
+      "forest-velvet-armchair",
+      "mushroom-table-lamp",
+      "washed-linen-throw"
+    ]
+  },
+  {
+    "slug": "modular-corner-sofa",
+    "id": "modular-corner-sofa",
+    "categoryId": "living-room",
+    "brandId": "noura-atelier",
+    "name": {
+      "en": "Modular Corner Sofa",
+      "ar": "كنبة زاوية معيارية"
+    },
+    "summary": {
+      "en": "Light grey weave · Left or right chaise",
+      "ar": "نسيج رمادي فاتح · زاوية يمين أو يسار"
+    },
+    "description": {
+      "en": "A generous corner sofa with a reversible chaise, made for family living rooms.",
+      "ar": "كنبة زاوية واسعة بجزء قابل للتبديل يميناً أو يساراً، مصمّمة لغرف المعيشة العائلية."
+    },
+    "price": 1490,
+    "availability": "pre-order",
+    "featured": false,
+    "arrivalDate": "2026-11-18",
+    "images": [
+      "/images/products/corner-sofa.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Dimensions",
+          "ar": "الأبعاد"
+        },
+        "value": {
+          "en": "W 280 × D 180 × H 80 cm",
+          "ar": "العرض ٢٨٠ × العمق ١٨٠ × الارتفاع ٨٠ سم"
+        }
+      },
+      {
+        "label": {
+          "en": "Materials",
+          "ar": "الخامات"
+        },
+        "value": {
+          "en": "Woven polyester, pine frame",
+          "ar": "نسيج بوليستر وهيكل من خشب الصنوبر"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "en": "Reversible chaise",
+        "ar": "جزء ممتد قابل للتبديل"
+      },
+      {
+        "en": "Made to order",
+        "ar": "يُصنع عند الطلب"
+      }
+    ],
+    "relatedIds": [
+      "round-walnut-coffee-table",
+      "hand-woven-wool-rug"
+    ]
+  },
+  {
+    "slug": "round-walnut-coffee-table",
+    "id": "round-walnut-coffee-table",
+    "categoryId": "living-room",
+    "brandId": "cedar-grain",
+    "name": {
+      "en": "Round Walnut Coffee Table",
+      "ar": "طاولة قهوة دائرية من الجوز"
+    },
+    "summary": {
+      "en": "Walnut veneer · 90 cm",
+      "ar": "قشرة خشب الجوز · ٩٠ سم"
+    },
+    "description": {
+      "en": "A low round coffee table with a warm walnut top and a softly rounded edge.",
+      "ar": "طاولة قهوة دائرية منخفضة بسطح دافئ من خشب الجوز وحافة مستديرة بنعومة."
+    },
+    "price": 249,
+    "originalPrice": 349,
+    "availability": "in-stock",
+    "featured": false,
+    "arrivalDate": "2026-12-05",
+    "images": [
+      "/images/products/coffee-table.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Dimensions",
+          "ar": "الأبعاد"
+        },
+        "value": {
+          "en": "Ø 90 × H 40 cm",
+          "ar": "القطر ٩٠ × الارتفاع ٤٠ سم"
+        }
+      },
+      {
+        "label": {
+          "en": "Materials",
+          "ar": "الخامات"
+        },
+        "value": {
+          "en": "Walnut veneer, solid beech base",
+          "ar": "قشرة جوز وقاعدة من خشب الزان الصلب"
+        }
+      },
+      {
+        "label": {
+          "en": "Care",
+          "ar": "العناية"
+        },
+        "value": {
+          "en": "Wipe with a dry cloth; use coasters",
+          "ar": "المسح بقطعة قماش جافة واستخدام قواعد الأكواب"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "en": "Rounded safe edge",
+        "ar": "حافة مستديرة آمنة"
+      },
+      {
+        "en": "Oiled finish",
+        "ar": "تشطيب بالزيت"
+      }
+    ],
+    "relatedIds": [
+      "ivory-linen-sofa",
+      "stoneware-vase-trio",
+      "hand-woven-wool-rug"
+    ]
+  },
+  {
+    "slug": "hand-woven-wool-rug",
+    "id": "hand-woven-wool-rug",
+    "categoryId": "living-room",
+    "brandId": "loom-house",
+    "name": {
+      "en": "Hand-Woven Wool Rug",
+      "ar": "سجادة صوف منسوجة يدوياً"
+    },
+    "summary": {
+      "en": "Pebble weave · Natural tones",
+      "ar": "نسج حصوي · ألوان طبيعية"
+    },
+    "description": {
+      "en": "A chunky pebble-weave rug hand-woven from wool in natural, undyed tones.",
+      "ar": "سجادة سميكة بنسج حصوي منسوجة يدوياً من الصوف بألوان طبيعية غير مصبوغة."
+    },
+    "price": 189,
+    "availability": "in-stock",
+    "featured": false,
+    "arrivalDate": "2026-11-22",
+    "images": [
+      "/images/products/woven-rug.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Materials",
+          "ar": "الخامات"
+        },
+        "value": {
+          "en": "Wool with cotton backing",
+          "ar": "صوف مع بطانة قطنية"
+        }
+      },
+      {
+        "label": {
+          "en": "Care",
+          "ar": "العناية"
+        },
+        "value": {
+          "en": "Vacuum without beater bar",
+          "ar": "التنظيف بالمكنسة دون فرشاة دوّارة"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "en": "Hand-woven",
+        "ar": "منسوجة يدوياً"
+      },
+      {
+        "en": "Undyed natural wool",
+        "ar": "صوف طبيعي غير مصبوغ"
+      }
+    ],
+    "options": [
+      {
+        "id": "size",
+        "label": {
+          "en": "Size",
+          "ar": "المقاس"
+        },
+        "values": [
+          {
+            "id": "160x230",
+            "label": {
+              "en": "160 × 230 cm",
+              "ar": "١٦٠ × ٢٣٠ سم"
+            }
+          },
+          {
+            "id": "200x300",
+            "label": {
+              "en": "200 × 300 cm",
+              "ar": "٢٠٠ × ٣٠٠ سم"
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "id": "160x230",
+        "options": {
+          "size": "160x230"
+        },
+        "price": 189,
+        "availability": "in-stock",
+        "image": "/images/products/woven-rug.webp"
+      },
+      {
+        "id": "200x300",
+        "options": {
+          "size": "200x300"
+        },
+        "price": 279,
+        "availability": "in-stock",
+        "image": "/images/products/woven-rug.webp"
+      }
+    ],
+    "relatedIds": [
+      "ivory-linen-sofa",
+      "round-walnut-coffee-table"
+    ]
+  },
+  {
+    "slug": "rattan-terracotta-armchair",
+    "id": "rattan-terracotta-armchair",
+    "categoryId": "furniture",
+    "brandId": "noura-atelier",
+    "name": {
+      "en": "Rattan Terracotta Armchair",
+      "ar": "كرسي خيزران تيراكوتا"
+    },
+    "summary": {
+      "en": "Bent rattan arms · Terracotta cushions",
+      "ar": "مساند خيزران منحنية · وسائد تيراكوتا"
+    },
+    "description": {
+      "en": "A sculptural armchair with bent rattan arms and thick terracotta cushions.",
+      "ar": "كرسي بتصميم نحتي بمساند من الخيزران المنحني ووسائد سميكة بلون التيراكوتا."
+    },
+    "price": 349,
+    "availability": "in-stock",
+    "featured": true,
+    "arrivalDate": "2026-12-08",
+    "images": [
+      "/images/products/rattan-armchair.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Dimensions",
+          "ar": "الأبعاد"
+        },
+        "value": {
+          "en": "W 68 × D 80 × H 76 cm",
+          "ar": "العرض ٦٨ × العمق ٨٠ × الارتفاع ٧٦ سم"
+        }
+      },
+      {
+        "label": {
+          "en": "Materials",
+          "ar": "الخامات"
+        },
+        "value": {
+          "en": "Natural rattan, cotton cushions",
+          "ar": "خيزران طبيعي ووسائد قطنية"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "en": "Hand-bent rattan",
+        "ar": "خيزران منحني يدوياً"
+      },
+      {
+        "en": "Removable cushion covers",
+        "ar": "أغطية وسائد قابلة للنزع"
+      }
+    ],
+    "relatedIds": [
+      "woven-rattan-pendant",
+      "terracotta-bud-vase",
+      "fluted-pedestal-table"
+    ]
+  },
+  {
+    "slug": "walnut-dining-chair",
+    "id": "walnut-dining-chair",
+    "categoryId": "furniture",
+    "brandId": "cedar-grain",
+    "name": {
+      "en": "Walnut Dining Chair",
+      "ar": "كرسي طعام من الجوز"
+    },
+    "summary": {
+      "en": "Moulded walnut · Solid beech legs",
+      "ar": "جوز مشكّل · أرجل من الزان الصلب"
+    },
+    "description": {
+      "en": "A light, curved dining chair with a moulded walnut seat and back.",
+      "ar": "كرسي طعام خفيف ومنحنٍ بمقعد وظهر من خشب الجوز المشكّل."
+    },
+    "price": 119,
+    "availability": "in-stock",
+    "featured": false,
+    "arrivalDate": "2026-11-30",
+    "images": [
+      "/images/products/dining-chair.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Dimensions",
+          "ar": "الأبعاد"
+        },
+        "value": {
+          "en": "W 48 × D 52 × H 78 cm",
+          "ar": "العرض ٤٨ × العمق ٥٢ × الارتفاع ٧٨ سم"
+        }
+      },
+      {
+        "label": {
+          "en": "Materials",
+          "ar": "الخامات"
+        },
+        "value": {
+          "en": "Walnut-veneered plywood, beech",
+          "ar": "خشب رقائقي بقشرة جوز وزان"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "en": "Stackable profile",
+        "ar": "تصميم قابل للتكديس"
+      }
+    ],
+    "relatedIds": [
+      "oak-dining-table",
+      "fluted-pedestal-table"
+    ]
+  },
+  {
+    "slug": "oak-dining-table",
+    "id": "oak-dining-table",
+    "categoryId": "furniture",
+    "brandId": "cedar-grain",
+    "name": {
+      "en": "Oak Dining Table",
+      "ar": "طاولة طعام من البلوط"
+    },
+    "summary": {
+      "en": "Solid oak · Natural oil finish",
+      "ar": "بلوط صلب · تشطيب بالزيت الطبيعي"
+    },
+    "description": {
+      "en": "A solid oak dining table with tapered legs, sized for everyday family dinners.",
+      "ar": "طاولة طعام من البلوط الصلب بأرجل مستدقّة، بمقاس مناسب لعشاء العائلة اليومي."
+    },
+    "price": 599,
+    "availability": "in-stock",
+    "featured": true,
+    "arrivalDate": "2026-11-20",
+    "images": [
+      "/images/products/dining-table.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Materials",
+          "ar": "الخامات"
+        },
+        "value": {
+          "en": "Solid oak, natural oil",
+          "ar": "بلوط صلب وزيت طبيعي"
+        }
+      },
+      {
+        "label": {
+          "en": "Care",
+          "ar": "العناية"
+        },
+        "value": {
+          "en": "Re-oil once a year",
+          "ar": "إعادة التزييت مرة في السنة"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "en": "Solid oak top",
+        "ar": "سطح من البلوط الصلب"
+      },
+      {
+        "en": "Chairs sold separately",
+        "ar": "الكراسي تُباع بشكل منفصل"
+      }
+    ],
+    "options": [
+      {
+        "id": "size",
+        "label": {
+          "en": "Size",
+          "ar": "المقاس"
+        },
+        "values": [
+          {
+            "id": "six",
+            "label": {
+              "en": "6 seats · 180 cm",
+              "ar": "٦ مقاعد · ١٨٠ سم"
+            }
+          },
+          {
+            "id": "eight",
+            "label": {
+              "en": "8 seats · 220 cm",
+              "ar": "٨ مقاعد · ٢٢٠ سم"
+            }
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "id": "six",
+        "options": {
+          "size": "six"
+        },
+        "price": 599,
+        "availability": "in-stock",
+        "image": "/images/products/dining-table.webp"
+      },
+      {
+        "id": "eight",
+        "options": {
+          "size": "eight"
+        },
+        "price": 749,
+        "availability": "pre-order"
+      }
+    ],
+    "relatedIds": [
+      "walnut-dining-chair",
+      "oak-sideboard",
+      "woven-rattan-pendant"
+    ]
+  },
+  {
+    "slug": "fluted-pedestal-table",
+    "id": "fluted-pedestal-table",
+    "categoryId": "furniture",
+    "brandId": "cedar-grain",
+    "name": {
+      "en": "Fluted Pedestal Table",
+      "ar": "طاولة بقاعدة مضلّعة"
+    },
+    "summary": {
+      "en": "Ash wood · Ø 110 cm",
+      "ar": "خشب الدردار · القطر ١١٠ سم"
+    },
+    "description": {
+      "en": "A round ash table on a fluted pedestal, for small dining rooms and breakfast corners.",
+      "ar": "طاولة دائرية من خشب الدردار على قاعدة مضلّعة، لغرف الطعام الصغيرة وزوايا الفطور."
+    },
+    "price": 429,
+    "availability": "limited",
+    "featured": false,
+    "arrivalDate": "2026-12-12",
+    "images": [
+      "/images/products/pedestal-table.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Dimensions",
+          "ar": "الأبعاد"
+        },
+        "value": {
+          "en": "Ø 110 × H 75 cm",
+          "ar": "القطر ١١٠ × الارتفاع ٧٥ سم"
+        }
+      },
+      {
+        "label": {
+          "en": "Materials",
+          "ar": "الخامات"
+        },
+        "value": {
+          "en": "Solid ash, matte lacquer",
+          "ar": "دردار صلب وورنيش مطفأ"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "en": "Seats four",
+        "ar": "تتسع لأربعة أشخاص"
+      }
+    ],
+    "relatedIds": [
+      "walnut-dining-chair",
+      "rattan-terracotta-armchair"
+    ]
+  },
+  {
+    "slug": "oak-sideboard",
+    "id": "oak-sideboard",
+    "categoryId": "furniture",
+    "brandId": "cedar-grain",
+    "name": {
+      "en": "Oak Sideboard",
+      "ar": "خزانة جانبية من البلوط"
+    },
+    "summary": {
+      "en": "Three drawers · Tapered legs",
+      "ar": "ثلاثة أدراج · أرجل مستدقّة"
+    },
+    "description": {
+      "en": "A compact oak sideboard with three soft-close drawers and tapered legs.",
+      "ar": "خزانة جانبية صغيرة من البلوط بثلاثة أدراج بإغلاق هادئ وأرجل مستدقّة."
+    },
+    "price": 549,
+    "availability": "out-of-stock",
+    "featured": false,
+    "arrivalDate": "2026-11-10",
+    "images": [
+      "/images/products/sideboard.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Dimensions",
+          "ar": "الأبعاد"
+        },
+        "value": {
+          "en": "W 90 × D 40 × H 82 cm",
+          "ar": "العرض ٩٠ × العمق ٤٠ × الارتفاع ٨٢ سم"
+        }
+      },
+      {
+        "label": {
+          "en": "Materials",
+          "ar": "الخامات"
+        },
+        "value": {
+          "en": "Oak veneer, solid oak legs",
+          "ar": "قشرة بلوط وأرجل من البلوط الصلب"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "en": "Soft-close drawers",
+        "ar": "أدراج بإغلاق هادئ"
+      }
+    ],
+    "relatedIds": [
+      "oak-dining-table",
+      "round-oak-wall-mirror"
+    ]
+  },
+  {
+    "slug": "tripod-floor-lamp",
+    "id": "tripod-floor-lamp",
+    "categoryId": "lighting",
+    "brandId": "lumen-studio",
+    "name": {
+      "en": "Tripod Floor Lamp",
+      "ar": "مصباح أرضي ثلاثي الأرجل"
+    },
+    "summary": {
+      "en": "Beech tripod · Linen shade",
+      "ar": "أرجل من الزان · غطاء من الكتان"
+    },
+    "description": {
+      "en": "A tall tripod floor lamp in natural beech with a soft white linen drum shade.",
+      "ar": "مصباح أرضي طويل بثلاث أرجل من خشب الزان الطبيعي وغطاء أسطواني من الكتان الأبيض."
+    },
+    "price": 199,
+    "originalPrice": 279,
+    "availability": "in-stock",
+    "featured": false,
+    "arrivalDate": "2026-12-01",
+    "images": [
+      "/images/products/floor-lamp.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Dimensions",
+          "ar": "الأبعاد"
+        },
+        "value": {
+          "en": "H 152 cm · Shade Ø 45 cm",
+          "ar": "الارتفاع ١٥٢ سم · قطر الغطاء ٤٥ سم"
+        }
+      },
+      {
+        "label": {
+          "en": "Materials",
+          "ar": "الخامات"
+        },
+        "value": {
+          "en": "Beech wood, linen shade",
+          "ar": "خشب الزان وغطاء كتان"
+        }
+      },
+      {
+        "label": {
+          "en": "Bulb",
+          "ar": "المصباح"
+        },
+        "value": {
+          "en": "E27, LED recommended",
+          "ar": "قاعدة E27، يُنصح بمصباح LED"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "en": "Foot switch",
+        "ar": "مفتاح بالقدم"
+      },
+      {
+        "en": "Warm diffused light",
+        "ar": "إضاءة دافئة منتشرة"
+      }
+    ],
+    "relatedIds": [
+      "forest-velvet-armchair",
+      "mushroom-table-lamp",
+      "woven-rattan-pendant"
+    ]
+  },
+  {
+    "slug": "woven-rattan-pendant",
+    "id": "woven-rattan-pendant",
+    "categoryId": "lighting",
+    "brandId": "lumen-studio",
+    "name": {
+      "en": "Woven Rattan Pendant",
+      "ar": "مصباح معلّق من الخيزران المنسوج"
+    },
+    "summary": {
+      "en": "Hand-woven rattan · Ø 35 cm",
+      "ar": "خيزران منسوج يدوياً · القطر ٣٥ سم"
+    },
+    "description": {
+      "en": "A cylindrical pendant hand-woven from natural rattan that casts a soft patterned glow.",
+      "ar": "مصباح معلّق أسطواني منسوج يدوياً من الخيزران الطبيعي يبعث ضوءاً ناعماً بنقوش ظلال."
+    },
+    "price": 139,
+    "availability": "in-stock",
+    "featured": false,
+    "arrivalDate": "2026-11-26",
+    "images": [
+      "/images/products/rattan-pendant.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Dimensions",
+          "ar": "الأبعاد"
+        },
+        "value": {
+          "en": "Ø 35 × H 48 cm · Cord 120 cm",
+          "ar": "القطر ٣٥ × الارتفاع ٤٨ سم · السلك ١٢٠ سم"
+        }
+      },
+      {
+        "label": {
+          "en": "Materials",
+          "ar": "الخامات"
+        },
+        "value": {
+          "en": "Natural rattan, textile cord",
+          "ar": "خيزران طبيعي وسلك قماشي"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "en": "Adjustable cord length",
+        "ar": "طول سلك قابل للتعديل"
+      }
+    ],
+    "relatedIds": [
+      "oak-dining-table",
+      "rattan-terracotta-armchair"
+    ]
+  },
+  {
+    "slug": "mushroom-table-lamp",
+    "id": "mushroom-table-lamp",
+    "categoryId": "lighting",
+    "brandId": "lumen-studio",
+    "name": {
+      "en": "Mushroom Table Lamp",
+      "ar": "مصباح طاولة على شكل فطر"
+    },
+    "summary": {
+      "en": "Black metal base · Linen cone shade",
+      "ar": "قاعدة معدنية سوداء · غطاء كتان مخروطي"
+    },
+    "description": {
+      "en": "A compact table lamp with a matte black base and an ivory linen cone shade.",
+      "ar": "مصباح طاولة صغير بقاعدة سوداء مطفأة وغطاء مخروطي من الكتان العاجي."
+    },
+    "price": 89,
+    "availability": "in-stock",
+    "featured": false,
+    "arrivalDate": "2026-12-09",
+    "images": [
+      "/images/products/table-lamp.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Dimensions",
+          "ar": "الأبعاد"
+        },
+        "value": {
+          "en": "H 42 cm · Shade Ø 30 cm",
+          "ar": "الارتفاع ٤٢ سم · قطر الغطاء ٣٠ سم"
+        }
+      },
+      {
+        "label": {
+          "en": "Bulb",
+          "ar": "المصباح"
+        },
+        "value": {
+          "en": "E14, LED recommended",
+          "ar": "قاعدة E14، يُنصح بمصباح LED"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "en": "In-line switch",
+        "ar": "مفتاح على السلك"
+      }
+    ],
+    "relatedIds": [
+      "cloud-boucle-lounge-chair",
+      "oak-sideboard"
+    ]
+  },
+  {
+    "slug": "terracotta-bud-vase",
+    "id": "terracotta-bud-vase",
+    "categoryId": "decoration",
+    "brandId": "terra-ceramics",
+    "name": {
+      "en": "Terracotta Bud Vase",
+      "ar": "مزهرية تيراكوتا صغيرة"
+    },
+    "summary": {
+      "en": "Glazed terracotta · H 14 cm",
+      "ar": "تيراكوتا مزججة · الارتفاع ١٤ سم"
+    },
+    "description": {
+      "en": "A small round bud vase in matte-glazed terracotta, for single stems and dried branches.",
+      "ar": "مزهرية صغيرة دائرية من التيراكوتا بطلاء مطفأ، لغصن واحد أو أغصان مجففة."
+    },
+    "price": 29,
+    "availability": "in-stock",
+    "featured": false,
+    "arrivalDate": "2026-12-11",
+    "images": [
+      "/images/products/bud-vase.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Materials",
+          "ar": "الخامات"
+        },
+        "value": {
+          "en": "Glazed terracotta",
+          "ar": "تيراكوتا مزججة"
+        }
+      },
+      {
+        "label": {
+          "en": "Care",
+          "ar": "العناية"
+        },
+        "value": {
+          "en": "Watertight inside; hand wash",
+          "ar": "محكمة من الداخل وتُغسل باليد"
+        }
+      }
+    ],
+    "relatedIds": [
+      "stoneware-vase-trio",
+      "earth-tones-vessel-set"
+    ]
+  },
+  {
+    "slug": "stoneware-vase-trio",
+    "id": "stoneware-vase-trio",
+    "categoryId": "decoration",
+    "brandId": "terra-ceramics",
+    "name": {
+      "en": "Stoneware Vase Trio",
+      "ar": "ثلاث مزهريات من الخزف الحجري"
+    },
+    "summary": {
+      "en": "Set of 3 · Raw clay texture",
+      "ar": "مجموعة من ٣ · ملمس طين خام"
+    },
+    "description": {
+      "en": "Three hand-shaped stoneware vases in soft sand tones with a raw, textured finish.",
+      "ar": "ثلاث مزهريات من الخزف الحجري مشكّلة يدوياً بدرجات رملية هادئة وملمس خام."
+    },
+    "price": 69,
+    "availability": "limited",
+    "featured": false,
+    "arrivalDate": "2026-11-29",
+    "images": [
+      "/images/products/vase-trio.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Dimensions",
+          "ar": "الأبعاد"
+        },
+        "value": {
+          "en": "H 18, 22 and 26 cm",
+          "ar": "الارتفاع ١٨ و٢٢ و٢٦ سم"
+        }
+      },
+      {
+        "label": {
+          "en": "Materials",
+          "ar": "الخامات"
+        },
+        "value": {
+          "en": "Stoneware",
+          "ar": "خزف حجري"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "en": "Each piece varies slightly",
+        "ar": "تختلف كل قطعة قليلاً"
+      }
+    ],
+    "relatedIds": [
+      "terracotta-bud-vase",
+      "round-walnut-coffee-table"
+    ]
+  },
+  {
+    "slug": "earth-tones-vessel-set",
+    "id": "earth-tones-vessel-set",
+    "categoryId": "decoration",
+    "brandId": "terra-ceramics",
+    "name": {
+      "en": "Earth Tones Vessel Set",
+      "ar": "مجموعة أوانٍ بألوان الأرض"
+    },
+    "summary": {
+      "en": "Set of 4 · Terracotta, ink and blue",
+      "ar": "مجموعة من ٤ · تيراكوتا وأسود وأزرق"
+    },
+    "description": {
+      "en": "Four ceramic vessels in terracotta, ink, cobalt and ivory for shelves and side tables.",
+      "ar": "أربع أوانٍ خزفية بألوان التيراكوتا والأسود والكوبالت والعاجي للرفوف والطاولات الجانبية."
+    },
+    "price": 89,
+    "originalPrice": 129,
+    "availability": "in-stock",
+    "featured": false,
+    "arrivalDate": "2026-12-06",
+    "images": [
+      "/images/products/vessel-set.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Materials",
+          "ar": "الخامات"
+        },
+        "value": {
+          "en": "Glazed ceramic",
+          "ar": "خزف مزجج"
+        }
+      },
+      {
+        "label": {
+          "en": "Care",
+          "ar": "العناية"
+        },
+        "value": {
+          "en": "Decorative use; dust with a soft cloth",
+          "ar": "للزينة فقط وتنظف بقطعة قماش ناعمة"
+        }
+      }
+    ],
+    "relatedIds": [
+      "terracotta-bud-vase",
+      "stoneware-vase-trio",
+      "oak-sideboard"
+    ]
+  },
+  {
+    "slug": "round-oak-wall-mirror",
+    "id": "round-oak-wall-mirror",
+    "categoryId": "decoration",
+    "brandId": "cedar-grain",
+    "name": {
+      "en": "Round Oak Wall Mirror",
+      "ar": "مرآة حائط دائرية بإطار البلوط"
+    },
+    "summary": {
+      "en": "Ø 80 cm · Solid oak frame",
+      "ar": "القطر ٨٠ سم · إطار من البلوط الصلب"
+    },
+    "description": {
+      "en": "A large round mirror in a slim solid oak frame for entrances and living rooms.",
+      "ar": "مرآة دائرية كبيرة بإطار رفيع من البلوط الصلب للمداخل وغرف المعيشة."
+    },
+    "price": 159,
+    "availability": "in-stock",
+    "featured": false,
+    "arrivalDate": "2026-11-24",
+    "images": [
+      "/images/products/oak-mirror.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Dimensions",
+          "ar": "الأبعاد"
+        },
+        "value": {
+          "en": "Ø 80 cm · Depth 3 cm",
+          "ar": "القطر ٨٠ سم · العمق ٣ سم"
+        }
+      },
+      {
+        "label": {
+          "en": "Materials",
+          "ar": "الخامات"
+        },
+        "value": {
+          "en": "Solid oak, 4 mm glass",
+          "ar": "بلوط صلب وزجاج ٤ مم"
+        }
+      }
+    ],
+    "highlights": [
+      {
+        "en": "Wall fixings included",
+        "ar": "مثبتات الحائط مرفقة"
+      }
+    ],
+    "relatedIds": [
+      "oak-sideboard",
+      "earth-tones-vessel-set"
+    ]
+  },
+  {
+    "slug": "washed-linen-throw",
+    "id": "washed-linen-throw",
+    "categoryId": "decoration",
+    "brandId": "loom-house",
+    "name": {
+      "en": "Washed Linen Throw",
+      "ar": "غطاء كتان مغسول"
+    },
+    "summary": {
+      "en": "100% linen · 130 × 170 cm",
+      "ar": "كتان ١٠٠٪ · ١٣٠ × ١٧٠ سم"
+    },
+    "description": {
+      "en": "A soft, stonewashed linen throw with a relaxed crinkled texture.",
+      "ar": "غطاء ناعم من الكتان المغسول بالحجر بملمس مجعّد مريح."
+    },
+    "price": 59,
+    "availability": "in-stock",
+    "featured": false,
+    "arrivalDate": "2026-12-03",
+    "images": [
+      "/images/products/linen-throw.webp"
+    ],
+    "specifications": [
+      {
+        "label": {
+          "en": "Materials",
+          "ar": "الخامات"
+        },
+        "value": {
+          "en": "100% stonewashed linen",
+          "ar": "كتان مغسول بالحجر ١٠٠٪"
+        }
+      },
+      {
+        "label": {
+          "en": "Care",
+          "ar": "العناية"
+        },
+        "value": {
+          "en": "Machine wash at 30 °C",
+          "ar": "غسيل آلي على ٣٠ درجة"
+        }
+      }
+    ],
+    "options": [
+      {
+        "id": "color",
+        "label": {
+          "en": "Color",
+          "ar": "اللون"
+        },
+        "values": [
+          {
+            "id": "natural",
+            "label": {
+              "en": "Natural",
+              "ar": "طبيعي"
+            },
+            "swatch": "#D9CDB8"
+          },
+          {
+            "id": "clay",
+            "label": {
+              "en": "Clay",
+              "ar": "طيني"
+            },
+            "swatch": "#C08A6B"
+          },
+          {
+            "id": "sage",
+            "label": {
+              "en": "Sage",
+              "ar": "مريمية"
+            },
+            "swatch": "#A9B39D"
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "id": "natural",
+        "options": {
+          "color": "natural"
+        },
+        "price": 59,
+        "availability": "in-stock"
+      },
+      {
+        "id": "clay",
+        "options": {
+          "color": "clay"
+        },
+        "price": 59,
+        "availability": "in-stock"
+      },
+      {
+        "id": "sage",
+        "options": {
+          "color": "sage"
+        },
+        "price": 59,
+        "availability": "limited"
+      }
+    ],
+    "relatedIds": [
+      "ivory-linen-sofa",
+      "cloud-boucle-lounge-chair"
+    ]
+  }
+]

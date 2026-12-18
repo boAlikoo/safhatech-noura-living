@@ -1,0 +1,34 @@
+[
+  {
+    "id": "furniture",
+    "name": {
+      "en": "Furniture",
+      "ar": "أثاث"
+    },
+    "icon": "LayoutGrid"
+  },
+  {
+    "id": "lighting",
+    "name": {
+      "en": "Lighting",
+      "ar": "إضاءة"
+    },
+    "icon": "LayoutGrid"
+  },
+  {
+    "id": "decoration",
+    "name": {
+      "en": "Decoration",
+      "ar": "ديكور"
+    },
+    "icon": "LayoutGrid"
+  },
+  {
+    "id": "living-room",
+    "name": {
+      "en": "Living Room",
+      "ar": "غرفة المعيشة"
+    },
+    "icon": "LayoutGrid"
+  }
+]

@@ -1,0 +1,76 @@
+{
+  "id": "noura-living",
+  "name": {
+    "en": "NOURA Living",
+    "ar": "نورة ليفينغ"
+  },
+  "location": {
+    "en": "Beirut, Lebanon",
+    "ar": "بيروت، لبنان"
+  },
+  "address": {
+    "en": "Beirut, Lebanon",
+    "ar": "بيروت، لبنان"
+  },
+  "logo": "/images/branding/mark.svg",
+  "demo": true,
+  "timezone": "Asia/Beirut",
+  "hours": [
+    [],
+    [
+      {
+        "opens": "10:00",
+        "closes": "19:00"
+      }
+    ],
+    [
+      {
+        "opens": "10:00",
+        "closes": "19:00"
+      }
+    ],
+    [
+      {
+        "opens": "10:00",
+        "closes": "19:00"
+      }
+    ],
+    [
+      {
+        "opens": "10:00",
+        "closes": "19:00"
+      }
+    ],
+    [
+      {
+        "opens": "10:00",
+        "closes": "19:00"
+      }
+    ],
+    [
+      {
+        "opens": "10:00",
+        "closes": "17:00"
+      }
+    ]
+  ],
+  "contact": {
+    "phone": "",
+    "whatsapp": "",
+    "instagram": "",
+    "maps": "",
+    "email": ""
+  },
+  "metadata": {
+    "title": {
+      "en": "NOURA Living | Modern Furniture & Home Decor",
+      "ar": "نورة ليفينغ | أثاث عصري وديكور منزلي"
+    },
+    "description": {
+      "en": "Browse furniture, lighting and home decoration in the NOURA Living demonstration catalog.",
+      "ar": "تصفّح الأثاث والإضاءة والديكور المنزلي في كتالوج نورة ليفينغ التجريبي."
+    }
+  },
+  "delivery": null,
+  "warranty": null
+}

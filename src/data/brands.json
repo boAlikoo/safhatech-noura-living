@@ -1,0 +1,37 @@
+[
+  {
+    "id": "noura-atelier",
+    "name": {
+      "en": "NOURA Atelier",
+      "ar": "أتيليه نورة"
+    }
+  },
+  {
+    "id": "cedar-grain",
+    "name": {
+      "en": "Cedar & Grain",
+      "ar": "سيدار آند غرين"
+    }
+  },
+  {
+    "id": "lumen-studio",
+    "name": {
+      "en": "Lumen Studio",
+      "ar": "لومن ستوديو"
+    }
+  },
+  {
+    "id": "terra-ceramics",
+    "name": {
+      "en": "Terra Ceramics",
+      "ar": "تيرا للخزف"
+    }
+  },
+  {
+    "id": "loom-house",
+    "name": {
+      "en": "Loom House",
+      "ar": "لوم هاوس"
+    }
+  }
+]

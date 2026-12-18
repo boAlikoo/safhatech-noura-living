@@ -1,0 +1,15 @@
+{
+  "title": {
+    "en": "Elevate Your Space",
+    "ar": "ارتقِ بمساحتك"
+  },
+  "description": {
+    "en": "Modern furniture. Timeless style.",
+    "ar": "أثاث عصري. أناقة لا تزول."
+  },
+  "image": "/images/hero/living-room.webp",
+  "alt": {
+    "en": "Calm living room with a green modular sofa, a linen floor lamp and warm wood floors",
+    "ar": "غرفة معيشة هادئة بكنبة معيارية خضراء ومصباح أرضي من الكتان وأرضية خشبية دافئة"
+  }
+}
