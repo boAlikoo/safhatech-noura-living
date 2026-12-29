@@ -9,6 +9,7 @@ import settings from '../data/settings.json';
 import { Dialog, Photo } from '../components/Common.jsx';
 import ProductCard from '../components/ProductCard.jsx';
 import { discount, displayPrice, emptyFilters, filterProducts } from '../utils/catalog.js';
+import { useReveal } from '../hooks/useReveal.js';
 
 // Filtering, sorting, search, offers and paging are the Smart Product Catalog master's.
 // NOURA adds an editorial homepage (category tiles, best sellers, a banner) built only from existing data.
@@ -69,6 +70,8 @@ export default function Catalog({ shop, query }) {
   const limitKey = JSON.stringify([filters, query, shop.language]);
   const pageSize = limit.key === limitKey ? limit.count : settings.pageSize;
   const promotions = shop.features.offers ? products.filter((product) => discount(displayPrice(product), product.originalPrice) > 0) : [];
+  // Re-scan for scroll reveals whenever the visible product list changes.
+  useReveal(limitKey + pageSize + list);
   const count = filters.brands.length + filters.storage.length + filters.availability.length +
     Number(filters.min !== '' || filters.max !== '') + Number(Boolean(category));
 
@@ -107,7 +110,7 @@ export default function Catalog({ shop, query }) {
 
     <section className="shell category-tiles" id="categories" aria-labelledby="categories-title">
       <h2 id="categories-title" className="sr-only">{t.categories}</h2>
-      {categories.map((item) => <button type="button" className="category-tile" key={item.id}
+      {categories.map((item, index) => <button type="button" className="category-tile" key={item.id} data-reveal style={{ '--i': index }}
         onClick={() => shop.browse({ category: item.id, q: '' }, true)}>
         <Photo src={categoryCover(item.id)} alt="" />
         <span>{shop.label(item.name)}<ArrowRight size={15} className="rtl-mirror" aria-hidden="true" /></span>
@@ -115,17 +118,17 @@ export default function Catalog({ shop, query }) {
     </section>
 
     {featured.length > 0 && <section className="shell home-section" aria-labelledby="best-title">
-      <div className="section-head"><h2 id="best-title">{t.bestSellers}</h2><span className="rule" aria-hidden="true" />
+      <div className="section-head" data-reveal><h2 id="best-title">{t.bestSellers}</h2><span className="rule" aria-hidden="true" />
         <button type="button" className="text-link" onClick={() => { setLocal(emptyFilters); shop.browse({ category: '', q: '' }, true); }}>{t.viewAll}<ArrowRight size={15} className="rtl-mirror" aria-hidden="true" /></button></div>
-      <div className="product-row">{featured.slice(0, 4).map((product) => <ProductCard product={product} key={product.id} shop={shop} />)}</div>
+      <div className="product-row">{featured.slice(0, 4).map((product, index) => <ProductCard product={product} key={product.id} shop={shop} index={index} />)}</div>
     </section>}
 
     {promotions.length > 0 && <section className="shell home-section offers" aria-labelledby="offers-title">
-      <div className="section-head"><h2 id="offers-title">{t.offers}</h2><span className="rule" aria-hidden="true" /></div>
-      <div className="offers-list" tabIndex={0} role="group" aria-labelledby="offers-title">{promotions.map((offer) => {
+      <div className="section-head" data-reveal><h2 id="offers-title">{t.offers}</h2><span className="rule" aria-hidden="true" /></div>
+      <div className="offers-list" tabIndex={0} role="group" aria-labelledby="offers-title">{promotions.map((offer, index) => {
         const name = shop.label(offer.name);
         const price = displayPrice(offer);
-        return <Link key={offer.id} className="offer" to={'/products/' + offer.slug}>
+        return <Link key={offer.id} className="offer" to={'/products/' + offer.slug} data-reveal style={{ '--i': index }}>
           <Photo src={offer.images[0]} alt={name} /><span className="offer-copy"><span className="sale-tag">{t.save} <bdi>{shop.price(discount(price, offer.originalPrice))}</bdi></span>
             <strong>{name}</strong><span className="offer-prices"><strong><bdi>{shop.price(price)}</bdi></strong> <del><bdi>{shop.price(offer.originalPrice)}</bdi></del></span>
           </span>
@@ -133,7 +136,7 @@ export default function Catalog({ shop, query }) {
       })}</div>
     </section>}
 
-    {bannerPiece && <section className="home-banner" aria-labelledby="banner-title">
+    {bannerPiece && <section className="home-banner" aria-labelledby="banner-title" data-reveal>
       <div className="shell banner-inner">
         <div><h2 id="banner-title">{t.bannerTitle}</h2><p>{t.bannerText}</p></div>
         <a className="button light" href="#products-list">{t.collection}<ArrowRight size={16} className="rtl-mirror" aria-hidden="true" /></a>
@@ -142,7 +145,7 @@ export default function Catalog({ shop, query }) {
     </section>}
 
     <div className="shell catalog-content" id="products-list">
-      <div className="section-head collection-head"><h2>{t.collection}</h2><span className="rule" aria-hidden="true" /></div>
+      <div className="section-head collection-head" data-reveal><h2>{t.collection}</h2><span className="rule" aria-hidden="true" /></div>
       <nav className="categories" aria-label={t.categories}>
         {[{ id: '', name: null }, ...categories].map(({ id, name }) => <button type="button" className="category" aria-pressed={filters.category === id} key={id}
           onClick={() => shop.browse({ category: id, q: query }, true)}>{id ? shop.label(name) : t.all}</button>)}
@@ -163,8 +166,8 @@ export default function Catalog({ shop, query }) {
           </div>
           {!!chips.length && <div className="filter-chips">{chips.map((chip) =>
             <button type="button" key={chip.key} onClick={chip.clear} aria-label={t.remove + ': ' + chip.text}>{chip.text}<X size={12} aria-hidden="true" /></button>)}</div>}
-          {matches.length ? <div className={'product-grid' + (list ? ' list-view' : '')}>{matches.slice(0, pageSize).map((product) =>
-            <ProductCard product={product} key={product.id} shop={shop} />)}</div> :
+          {matches.length ? <div className={'product-grid' + (list ? ' list-view' : '')}>{matches.slice(0, pageSize).map((product, index) =>
+            <ProductCard product={product} key={product.id} shop={shop} index={index} />)}</div> :
             <div className="empty-state"><h3>{t.empty}</h3><p>{t.emptyHint}</p><button type="button" className="button primary" onClick={() => clear()}>{t.clear}</button></div>}
           {matches.length > pageSize && <div className="load-more"><button type="button" className="button secondary"
             onClick={() => setLimit({ key: limitKey, count: pageSize + settings.pageSize })}>{t.more}</button></div>}

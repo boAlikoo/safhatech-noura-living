@@ -56,10 +56,10 @@ export function Header({ shop, query, setQuery, submitSearch, status }) {
         <button className="icon-button" type="button" aria-expanded={searchOpen} aria-controls="site-search"
           aria-label={t.search} onClick={() => setSearchOpen(!searchOpen)}><Search size={20} aria-hidden="true" /></button>
         {shop.features.favorites && <button className="icon-button" type="button" onClick={() => shop.openPanel('favorites')} aria-label={t.favorites + ' (' + shop.favorites.length + ')'}>
-          <Heart size={20} aria-hidden="true" />{shop.favorites.length > 0 && <span className="counter">{shop.favorites.length}</span>}
+          <Heart size={20} aria-hidden="true" />{shop.favorites.length > 0 && <span className="counter" key={shop.favorites.length}>{shop.favorites.length}</span>}
         </button>}
         {shop.features.inquiry && <button className="icon-button" type="button" onClick={() => shop.openPanel('cart')} aria-label={t.cart + ' (' + shop.cartCount + ')'}>
-          <ShoppingBag size={20} aria-hidden="true" />{shop.cartCount > 0 && <span className="counter">{shop.cartCount}</span>}
+          <ShoppingBag size={20} aria-hidden="true" />{shop.cartCount > 0 && <span className="counter" key={shop.cartCount}>{shop.cartCount}</span>}
         </button>}
         <div className="header-preferences"><Preferences shop={shop} /></div>
       </div>

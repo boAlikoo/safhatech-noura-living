@@ -28,6 +28,7 @@ There is no checkout, payment, delivery promise, customer reviews or newsletter.
 - `src/data/` holds all editable content: business details and hours, hero, categories, collections (`brands.json`), products, settings and theme colors. `src/locales/` holds the English and Arabic interface text.
 - The JSON files follow the Smart Product Catalog master's schema, so `scripts/validate.js`, `src/utils/` and the tests are the master's. `theme.json` adds three optional colors (`accent`, `accentDark`, `sage`) for this design.
 - NOURA's own presentation lives in `src/components/SiteLayout.jsx`, `ProductCard.jsx`, `src/pages/Catalog.jsx`, the layout parts of `src/pages/ProductDetails.jsx`, and `src/index.css`.
+- The "Showroom layer" at the end of `src/index.css` adds the hero curtain lift, unveiled category and banner photos, drawn section rules, card lifts, favourite and counter pops, and direction-aware drawers. `src/hooks/useReveal.js` drives the scroll reveals. Visitors who prefer reduced motion get a static page.
 - Category tiles and the banner reuse product photos, so they need no extra data. A tile shows the first piece in its category that is not a best seller. The banner shows the next piece not already used.
 - Routes: the catalog is at `/` (category and search in the URL, for example `/?category=lighting`), and each product is at `/products/:slug`.
 - Browser storage uses the key `safhatech:noura-living:catalog:v1`. Only language, currency, favorites and cart IDs are saved.

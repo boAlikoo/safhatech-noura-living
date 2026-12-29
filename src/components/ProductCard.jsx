@@ -5,7 +5,7 @@ import { defaultVariant, displayPrice, discount } from '../utils/catalog.js';
 
 // NOURA card: photo and name open the details page; one action adds to the inquiry cart,
 // or opens the details page first when the piece needs a size or color choice.
-export default function ProductCard({ product, shop }) {
+export default function ProductCard({ product, shop, index = 0 }) {
   const { t } = shop;
   const name = shop.label(product.name);
   const price = displayPrice(product);
@@ -13,7 +13,7 @@ export default function ProductCard({ product, shop }) {
   const url = '/products/' + product.slug;
   const hasChoices = Boolean(product.variants?.length);
   const reduction = discount(price, product.originalPrice);
-  return <article className="product-card">
+  return <article className="product-card" data-reveal style={{ '--i': index % 4 }}>
     <div className="product-media">
       <Link to={url} aria-label={t.details + ': ' + name}><Photo src={product.images[0]} alt={name} /></Link>
       <Favorite product={product} shop={shop} />

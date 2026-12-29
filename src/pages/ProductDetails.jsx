@@ -110,7 +110,7 @@ function Details({ product, shop }) {
       </div>
     </div>
     {/* Description and specifications as tabs (NOURA layout); the content is the master's. */}
-    <section className="spec-panel" aria-label={t.tabs}>
+    <section className="spec-panel" aria-label={t.tabs} data-reveal>
       <div className="tab-list" role="tablist" aria-label={t.tabs}>
         {[['description', t.description], ['specs', t.specs]].map(([id, label]) =>
           <button key={id} type="button" role="tab" id={'tab-' + id} aria-controls={'panel-' + id} aria-selected={tab === id}
@@ -125,8 +125,8 @@ function Details({ product, shop }) {
           <div key={label.en}><dt>{shop.label(label)}</dt><dd>{shop.label(value)}</dd></div>)}</dl> : <p className="muted">{shop.label(product.summary)}</p>}
       </div>
     </section>
-    {!!related.length && <section className="related"><h2>{t.related}</h2><div className="related-list">{related.map((item) =>
-      <article className="related-item" key={item.id}><Link to={'/products/' + item.slug}><Photo src={item.images[0]} alt={shop.label(item.name)} />
+    {!!related.length && <section className="related"><h2>{t.related}</h2><div className="related-list">{related.map((item, index) =>
+      <article className="related-item" key={item.id} data-reveal style={{ '--i': index }}><Link to={'/products/' + item.slug}><Photo src={item.images[0]} alt={shop.label(item.name)} />
         <span>{shop.label(item.name)}<strong>{displayPrice(item) === null ? t.ask : <bdi>{shop.price(displayPrice(item))}</bdi>}</strong></span></Link>
         <Favorite product={item} shop={shop} />
       </article>)}</div></section>}
